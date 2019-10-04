@@ -1,0 +1,12 @@
+One of the most important resources for students is [PAUL](https://paul.upb.de/).
+For lectures in each semester, we should provide links and lecture-codes to the individual lectures on PAUL.
+
+## Get PAUL data
+
+* Navigate to `PAUL` -> `Course Catalogue` -> `Search Courses`
+* In the form
+    * select the `Course catalogue` for the correct semester and
+    * put `Ngonga` in the field `Instructor (last name)`.
+* In the results list:
+    * use the displayed metadata and
+    * copy the displayed URLs. The last part of `ARGUMENTS` can be removed.
