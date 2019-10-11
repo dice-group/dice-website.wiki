@@ -1,7 +1,7 @@
 One of the most important resources for students is [PAUL](https://paul.upb.de/).
 For lectures in each semester, we should provide links and lecture-codes to the individual lectures on PAUL.
 
-## Get PAUL data
+## Get PAUL links
 
 * Open [PAUL](https://paul.uni-paderborn.de/)
 * Ensure you are NOT logged in.
