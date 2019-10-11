@@ -12,4 +12,5 @@ For lectures in each semester, we should provide links and lecture-codes to the 
     * put `Ngonga` in the field `Instructor (last name)`.
 * In the results list:
     * use the displayed metadata and
-    * copy the displayed URLs. The last part of `ARGUMENTS` can be removed.
+    * copy the displayed URLs.
+    * The last part of `ARGUMENTS` (starting with `,-N0,-N0`) can be removed.
