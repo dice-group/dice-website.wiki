@@ -3,6 +3,9 @@ For lectures in each semester, we should provide links and lecture-codes to the 
 
 ## Get PAUL data
 
+* Open [PAUL](https://paul.uni-paderborn.de/)
+* Ensure you are NOT logged in.
+* Select language English
 * Navigate to `PAUL` -> `Course Catalogue` -> `Search Courses`
 * In the form
     * select the `Course catalogue` for the correct semester and
