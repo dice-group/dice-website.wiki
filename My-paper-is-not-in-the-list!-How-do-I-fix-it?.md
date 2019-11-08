@@ -3,6 +3,7 @@ To ensure that your paper appears on the website, please follow this steps:
 1. Make sure your paper appears on [Dice Bibsonomy page](https://www.bibsonomy.org/user/dice-research) and is tagged with `dice` or `simba` tags, if not:
    1. Make sure you've [added](https://wikis.uni-paderborn.de/dice/Paper_writing#Updating_Bibsonomy) your paper to bib file
    2. Make sure you've [uploaded](https://wikis.uni-paderborn.de/dice/Paper_writing#Upload_to_Bibsonomy) new bib file to bibsonomy
+   3. Make sure your publications either use your name, or have your `publicationTag` used on the website
 2. Make sure website was recently deployed (check the time of latest commit on `master` branch)
 
 Papers on the website are only updated during deployments, so even if you add your paper to bib file and publish it to bibsonomy - website _will not_ be updated automatically.  
