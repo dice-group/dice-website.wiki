@@ -6,7 +6,8 @@
     2. Base branch: `master`, compare: `develop`
     3. Describe what / why are you deploying
 3. Wait for all the checks to _pass_
-4. Hit "Merge" button
+4. (optional) Visually inspect deployed preview by clicking on Netlify PR status check
+5. Hit "Merge" button
 
 After successful merge, the website will be automatically re-deployed to live domain in the next ~5-10 minutes.
 
