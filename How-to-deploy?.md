@@ -5,7 +5,8 @@
     1. Use "New pull request" button in Github UI
     2. Base branch: `master`, compare: `develop`
     3. Describe what / why are you deploying
-3. Wait for all the checks to _pass_
+3. Wait for all the checks to _pass_:
+    - Netlify preview might fail sometimes - it's still OK to merge so long as `build` check passes
 4. (optional) Visually inspect deployed preview by clicking on Netlify PR status check
 5. Hit "Merge" button
 
