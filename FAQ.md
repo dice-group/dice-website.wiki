@@ -26,3 +26,68 @@ And here's a github gist:
 ```
 
 For more examples and detailed explanation of available embed in the extension [docs](https://gatsby-mdx-embed.netlify.com/).
+
+## What additional tags can I use in `mdx` documents?
+
+In addition to HTML tags, DICE website provides a set of helper tags and components.  
+
+### Link
+
+Link to one of the internal resources. When used - Gatsby will handle transitions between pages seamlessly.  
+While you can use simple `<a href="">` equivalent - it's recommended to use `<Link to="">` instead.
+
+Example usage:  
+
+```js
+<Link to="/privacy">Datenschutzerklärung</Link>
+```
+
+### ExternalLink
+
+Extension of `<a href="">` tag that visually denotes current link as external.  
+If `kind="pdf"` property is passed - will denote current link as external PDF.  
+
+Examples:
+
+```js
+<ExternalLink to="https://cs.uni-paderborn.de/studium/beratung-und-unterstuetzung/mentorenprogramm/">
+  Mentorenprogramm Informatik
+</ExternalLink>
+
+<ExternalLink
+     kind="pdf"
+     to="https://www.uni-paderborn.de/fileadmin/zv/4-4/stellenangebote/Kennziffer4023_Verlaengerung.pdf"
+   >
+  Early Stage Researcher on the veracity of knowledge graphs
+</ExternalLink>
+```
+
+### Image
+
+A component that allows embedding pre-processed images into the document.  
+If you are using image from `images/` folder - this component is required!  
+Gatsby pre-processes images on build and generates image paths dynamically, so using simple `<img>` tag won't work.  
+Using `<Image>` allows to easily reference image by its filename.
+
+Example:
+
+```js
+<Image filename='apache-spark.png' style="height: 50%; width: 50%;"/>
+```
+
+### Table
+
+Basic 2 column table component.  
+Primarily used on [Contacts](https://dice-research.org/contact/) page.
+
+Example:
+
+```js
+<Table
+  data={[
+    { key: 'Position', value: 'Head of DICE' },
+    { key: 'Phone', value: <a href="tel:+49 5251 603342">+49 5251 603342</a> },
+    { key: 'Fax', value: <a href="tel:+49-5251-603436">+49 5251 603436</a> },
+  ]}
+/>
+```
