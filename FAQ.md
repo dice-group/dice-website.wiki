@@ -3,6 +3,20 @@
 Just adding or editing content is not enough to change it on the website.  
 Make sure you actually execute [deploy procedure](https://github.com/dice-group/dice-website/wiki/How-to-deploy%3F) as documented to see changes live.
 
+## How do I link to a specific heading on a page?
+
+When needed, you can use `#heading-name` (replace spaces with `-` and lowercase it) to reference headers anywhere in markdown, e.g.:
+
+```
+# My header
+
+...
+
+## Other part
+
+See [my header above](#my-header)
+```
+
 ## How do I embed Youtube, Twitter, etc?
 
 We use [@pauliescanlon/gatsby-mdx-embed](https://github.com/PaulieScanlon/gatsby-mdx-embed) extension to embed content into MDX pages.  
