@@ -1,7 +1,15 @@
+## How to test the website on local computers
+
+* Go to the `scripts` directory
+* To update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
+* To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
+
+
 ## I've added new document, but it's not on the website, what did I miss?
 
 Just adding or editing content is not enough to change it on the website.  
 Make sure you actually execute [deploy procedure](https://github.com/dice-group/dice-website/wiki/How-to-deploy%3F) as documented to see changes live.
+
 
 ## How do I link to a specific heading on a page?
 
