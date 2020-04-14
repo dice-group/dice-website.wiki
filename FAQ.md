@@ -1,8 +1,9 @@
 ## How to test the website on local computers
 
 * Go to the `scripts` directory
-* To update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
 * To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
+* On messages like "_Couldn't find the plugin_" update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
+* On messages like "_New minor version of npm available!_" update NPM run `npm install -g npm`
 
 
 ## I've added new document, but it's not on the website, what did I miss?
