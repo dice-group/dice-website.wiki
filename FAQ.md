@@ -4,7 +4,7 @@
 * To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
 * On messages like "_Couldn't find the plugin_" update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
 * On messages like "_New minor version of npm available!_" update NPM run `npm install -g npm`
-* There are multiple scripts which can be executed using `npm <script>`. The scripts can be found in file [scripts/package.json](https://github.com/dice-group/dice-website/blob/develop/scripts/package.json)
+* There are multiple scripts which can be executed using `npm run-script <script>`. The scripts can be found in file [scripts/package.json](https://github.com/dice-group/dice-website/blob/develop/scripts/package.json)
 
 ## I've added new document, but it's not on the website, what did I miss?
 
