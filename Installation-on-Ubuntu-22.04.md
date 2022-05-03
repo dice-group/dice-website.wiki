@@ -1,5 +1,7 @@
 # Installation on Ubuntu 22.04 LTS (Jammy Jellyfish)
 
+**Warning**: This is a workaround. The nodejs package should be available soon.
+
 Installation by the default commands `sudo apt-get install nodejs npm` ([source](https://wiki.ubuntuusers.de/Node.js/a/revision/995733/#Installation)) produced an error message:  
 _Your distribution, identified as "jammy", is not currently supported_.
 
