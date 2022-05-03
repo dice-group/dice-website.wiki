@@ -1,6 +1,6 @@
 # Installation on Ubuntu 22.04 LTS (Jammy Jellyfish)
 
-**Warning**: This is a workaround. The nodejs package should be available soon.
+**Warning**: This is a workaround from 2022-05-03. The nodejs package should be available soon.
 
 Installation by the default commands `sudo apt-get install nodejs npm` ([source](https://wiki.ubuntuusers.de/Node.js/a/revision/995733/#Installation)) produced an error message:  
 _Your distribution, identified as "jammy", is not currently supported_.
@@ -30,3 +30,5 @@ Afterwards, Gatsby can be installed using ([source](https://www.gatsbyjs.com/doc
 npm install -g gatsby-cli
 gatsby --version  # Gatsby CLI version: 4.13.0
 ```
+
+To install the required packages use `npm install`. (Maybe Resolve dependency errors afterwards.)
