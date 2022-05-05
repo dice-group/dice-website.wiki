@@ -78,4 +78,16 @@ npm audit fix
 npm audit fix --force
 ```
 
-Note: Probably relevant: https://www.gatsbyjs.com/docs/local-https/
+Note: Probably relevant: https://www.gatsbyjs.com/docs/local-https/  
+Added node option https://stackoverflow.com/a/69665354
+
+```json
+  "scripts": {
+    "develop": "export NODE_OPTIONS=--openssl-legacy-provider; gatsby develop",
+  },
+```
+
+Error: `You must provide the URL of lib/mappings.wasm`  
+State: Probably best is to downgrade node (currently installed: v18.0.0) 
+
+
