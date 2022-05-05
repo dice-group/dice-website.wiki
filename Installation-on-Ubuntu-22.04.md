@@ -69,3 +69,13 @@ npm ERR!     ~/.npm/_logs/2022-05-05T06_51_24_820Z-debug-0.log
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
 ```
+
+```bash
+npm update
+[...]
+npm audit fix
+[...]
+npm audit fix --force
+```
+
+Note: Probably relevant: https://www.gatsbyjs.com/docs/local-https/
