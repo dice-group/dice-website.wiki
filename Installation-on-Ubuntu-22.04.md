@@ -32,3 +32,40 @@ gatsby --version  # Gatsby CLI version: 4.13.0
 ```
 
 To install the required packages use `npm install`. (Maybe Resolve dependency errors afterwards.)
+
+## Dependencies
+
+```json
+    "react": "^17.0.1",
+    "react-dom": "^17.0.1",
+```
+
+```bash
+npm update
+npm ERR! code ERESOLVE
+npm ERR! ERESOLVE unable to resolve dependency tree
+npm ERR! 
+npm ERR! While resolving: dice-website@1.1.0
+npm ERR! Found: react@17.0.2
+npm ERR! node_modules/react
+npm ERR!   react@"^17.0.1" from the root project
+npm ERR! 
+npm ERR! Could not resolve dependency:
+npm ERR! peer react@"^0.14.x || ^15.x || ^16.x" from @mdx-js/tag@0.20.3
+npm ERR! node_modules/@mdx-js/tag
+npm ERR!   @mdx-js/tag@"^0.20.3" from the root project
+npm ERR! 
+npm ERR! Fix the upstream dependency conflict, or retry
+npm ERR! this command with --force, or --legacy-peer-deps
+npm ERR! to accept an incorrect (and potentially broken) dependency resolution.
+npm ERR! 
+npm ERR! See ~/.npm/eresolve-report.txt for a full report.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     ~/.npm/_logs/2022-05-05T06_51_24_820Z-debug-0.log
+```
+
+```json
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+```
