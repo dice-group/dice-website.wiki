@@ -1,5 +1,6 @@
 ## How to test the website on local computers
 
+* Installation instructions: [[Installation-on-Ubuntu-22.04]]
 * Go to the `scripts` directory
 * To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
 * On messages like "_Couldn't find the plugin_" update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
