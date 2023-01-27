@@ -1,11 +1,15 @@
 ## How to test the website on local computers
 
-* Installation instructions: [[Installation-on-Ubuntu-22.04]]
-* Go to the `scripts` directory
-* To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
-* On messages like "_Couldn't find the plugin_" update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
-* On messages like "_New minor version of npm available!_" update NPM run `npm install -g npm`
-* There are multiple scripts which can be executed using `npm run-script <script>`. The scripts can be found in file [scripts/package.json](https://github.com/dice-group/dice-website/blob/develop/scripts/package.json).
+* The best way is to use Docker, see the Docker contents in the [scripts directory](https://github.com/dice-group/dice-website/tree/develop/scripts).
+* The GitHub workflow uses the configuration in [.github/workflows](https://github.com/dice-group/dice-website/tree/develop/.github/workflows)
+* A local installation worked with <br>`gatsby --version | Gatsby CLI version: 4.13.0 | Gatsby version: 2.31.0`<br>`node --version | v14.21.2`<br>`npm --version | 6.14.17`:
+* Older info:
+  * Installation instructions: [[Installation-on-Ubuntu-22.04]]
+  * Go to the `scripts` directory
+  * To run Gatsby locally run `gatsby develop` (see [Gatsby docs](https://www.gatsbyjs.org/docs/quick-start))
+  * On messages like "_Couldn't find the plugin_" update the used packages run `npm update` (see [NPM CLI docs](https://docs.npmjs.com/cli-documentation/cli))
+  * On messages like "_New minor version of npm available!_" update NPM run `npm install -g npm`
+  * There are multiple scripts which can be executed using `npm run-script <script>`. The scripts can be found in file [scripts/package.json](https://github.com/dice-group/dice-website/blob/develop/scripts/package.json).
 Additionally, there are several `gatsby <commands>`, see [Gatsby CLI docs](https://www.gatsbyjs.org/docs/gatsby-cli/).
 
 ## I've added new document, but it's not on the website, what did I miss?
