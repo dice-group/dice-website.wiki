@@ -2,7 +2,7 @@
 
 * The best way is to use Docker, see the Docker contents in the [scripts directory](https://github.com/dice-group/dice-website/tree/develop/scripts).
 * The GitHub workflow uses the configuration in [.github/workflows](https://github.com/dice-group/dice-website/tree/develop/.github/workflows)
-* A local installation worked with <br>`gatsby --version | Gatsby CLI version: 4.13.0 | Gatsby version: 2.31.0`<br>`node --version | v14.21.2`<br>`npm --version | 6.14.17`:
+* A local installation (Adrian) worked with: <br>`gatsby --version | Gatsby CLI version: 4.13.0 | Gatsby version: 2.31.0`<br>`node --version | v14.21.2`<br>`npm --version | 6.14.17`
 * Older info:
   * Installation instructions: [[Installation-on-Ubuntu-22.04]]
   * Go to the `scripts` directory
